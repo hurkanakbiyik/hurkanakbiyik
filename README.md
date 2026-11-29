@@ -38,4 +38,10 @@ I also build and run two products: **[BiteCritic](https://bitecritic.com)**, whi
 
 </details>
 
+## Latest writing
+
+<!-- latest-writing:start -->
+- [Decision Island: making my agents come to me](https://hurricane.dev/blog/decision-island) · 29 Nov 2026
+<!-- latest-writing:end -->
+
 [LinkedIn](https://www.linkedin.com/in/hurkanakbiyik/) · [X](https://x.com/hurkanakbiyik) · [Blog](https://hurricane.dev/blog) · [More work](https://hurricane.dev/work)
