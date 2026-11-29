@@ -1,14 +1,14 @@
 # Hi, I'm Hürkan
 
-I am an engineering manager who still builds. I have worked in software for more than ten years and led engineering teams for more than five, at banking, fintech, retail and delivery companies in Amsterdam. For the past year and a half I have built and deployed AI agents, MCP servers and retrieval systems in production.
+I am an engineering manager who still builds. For the past year and a half I have built and deployed AI agents, MCP servers and retrieval systems in production.
 
 My rule for working with agents: **the agent asks, I decide.**
 
-## Open source
+## What I'm building in the open
 
-**[Ways of Working with AI](https://github.com/hurkanakbiyik/ways-of-working-with-ai)** is where I share the tools and setups I use to run several coding agents at once and still make the decisions myself. Its first entry is Decision Island, a macOS popup that brings an agent's questions to me.
+**[Ways of Working with AI](https://github.com/hurkanakbiyik/ways-of-working-with-ai)** is where I share the tools and setups I use to run several coding agents at once and still make the decisions myself. Its first entry is Decision Island, a macOS popup that brings an agent's questions to me. [Read how it works](https://hurricane.dev/blog/decision-island).
 
-![Decision Island: an agent's question, a permission prompt and a finished ping, shown as a popup under the MacBook notch](https://raw.githubusercontent.com/hurkanakbiyik/ways-of-working-with-ai/main/tools/decision-island/demo.gif)
+<img src="https://raw.githubusercontent.com/hurkanakbiyik/ways-of-working-with-ai/main/tools/decision-island/demo.gif" width="640" alt="Decision Island: an agent's question, a permission prompt and a finished ping, shown as a popup under the MacBook notch">
 
 **[mcp-llm-gateways](https://github.com/hurkanakbiyik/mcp-llm-gateways)** is an MCP server, an MCP security gateway, a streaming PII guardrail and a rate-limited fallback router, written in TypeScript.
 
@@ -18,37 +18,24 @@ Through my company, [Hurricane Software Solutions](https://hurricane.dev), I bui
 
 - **[Radiology report dictation](https://hurricane.dev/work/radiology-report-dictation).** The doctor dictates, and a structured report is ready to review.
 - **Clinical coding assistant.** It reads the clinical note and proposes the matching ICD codes.
-- **Surgeon voice assistant.** Doctors search patients and review labs and imaging by voice, hands-free in the operating room.
-- **Agent orchestration.** One orchestrator hands each request to the right specialized agent and brings back a single answer.
+- **Surgeon voice assistant.** Doctors review labs and imaging by voice, hands-free in the operating room.
+- **Agent orchestration.** One orchestrator hands each request to the right specialized agent.
 
-More on [hurricane.dev/work](https://hurricane.dev/work).
+I also build and run two products: **[BiteCritic](https://bitecritic.com)**, which rates dishes, not restaurants, and **MyFuture Finance**, an AI accountant in private beta.
 
-## Products I built and run
+<details>
+<summary><b>More about me</b></summary>
 
-- **[BiteCritic](https://bitecritic.com).** A food review platform that rates dishes, not restaurants. Live on the web, iOS and Android, in 8 languages.
-- **MyFuture Finance.** Fin, an AI accountant for families, startups and small companies. In private beta.
+<br>
 
-## Leading teams
+**Experience.** More than ten years in software and more than five leading engineering teams, at banking, fintech, retail and delivery companies in Amsterdam. I have led teams of 20+ engineers across four countries, managed engineering managers, and hired more than 30 engineers.
 
-I have led teams of 20+ engineers across four countries, managed engineering managers, and hired more than 30 engineers. Most of that work lives in private repositories, so the contribution graph says more than the repository list does.
+**What I work with.** TypeScript, Python, Java and Go. React, Next.js and Node.js. AWS, Azure, GCP, Kubernetes and Terraform. PostgreSQL, Kafka and Redis. MCP, RAG, multi-agent orchestration and agent evaluation.
 
-## What I work with
+**Background.** I studied computer engineering at Ankara University and published research on drone navigation for search and rescue.
 
-- **Languages:** TypeScript, Python, Java, Go
-- **Web:** React, Next.js, Node.js
-- **Cloud:** AWS, Azure, GCP, Kubernetes, Terraform
-- **Data:** PostgreSQL, Kafka, Redis
-- **AI:** MCP, RAG, multi-agent orchestration, agent evaluation, Claude Code
+**Why the repository list looks quiet.** Most of my day-to-day work lives in private repositories, so the contribution graph says more than the list does.
 
-## Background
+</details>
 
-I studied computer engineering at Ankara University and published research on drone navigation for search and rescue.
-
-## Writing
-
-- [Decision Island: making my agents come to me](https://hurricane.dev/blog/decision-island)
-
-## Find me
-
-- [LinkedIn](https://www.linkedin.com/in/hurkanakbiyik/)
-- [X](https://x.com/hurkanakbiyik)
+[LinkedIn](https://www.linkedin.com/in/hurkanakbiyik/) · [X](https://x.com/hurkanakbiyik) · [Blog](https://hurricane.dev/blog) · [More work](https://hurricane.dev/work)
