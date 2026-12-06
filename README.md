@@ -41,6 +41,7 @@ I also build and run two products: **[BiteCritic](https://bitecritic.com)**, whi
 ## Latest writing
 
 <!-- latest-writing:start -->
+- [Result Cards: knowing what is next on every topic](https://hurricane.dev/blog/result-cards) · 6 Dec 2026
 - [Decision Island: making my agents come to me](https://hurricane.dev/blog/decision-island) · 29 Nov 2026
 <!-- latest-writing:end -->
 
