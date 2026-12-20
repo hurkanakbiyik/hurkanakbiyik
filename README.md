@@ -41,9 +41,9 @@ I also build and run two products: **[BiteCritic](https://bitecritic.com)**, whi
 ## Latest writing
 
 <!-- latest-writing:start -->
+- [Engineering RFC: engineers sign the solution](https://hurricane.dev/blog/engineering-rfc) · 20 Dec 2026
 - [Product Spec: no guessing for engineers or agents](https://hurricane.dev/blog/product-spec) · 14 Dec 2026
 - [Result Cards: knowing what is next on every topic](https://hurricane.dev/blog/result-cards) · 6 Dec 2026
-- [Decision Island: making my agents come to me](https://hurricane.dev/blog/decision-island) · 29 Nov 2026
 <!-- latest-writing:end -->
 
 [LinkedIn](https://www.linkedin.com/in/hurkanakbiyik/) · [X](https://x.com/hurkanakbiyik) · [Blog](https://hurricane.dev/blog) · [More work](https://hurricane.dev/work)
